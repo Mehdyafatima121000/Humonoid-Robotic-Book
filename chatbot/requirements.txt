@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+langchain
+faiss-cpu
+sentence-transformers
+tf-keras
+python-multipart
+Jinja2
+beautifulsoup4
+lxml
+markdown
+langchain-text-splitters
+langchain-community
+langchain-openai
+unstructured
+python-dotenv
